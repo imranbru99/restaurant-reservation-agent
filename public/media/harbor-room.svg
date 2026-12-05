@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-label="Harbor dining room">
+  <rect width="960" height="420" fill="#f4ecdf"/>
+  <rect x="40" y="48" width="880" height="300" rx="18" fill="#1e3a4c"/>
+  <rect x="80" y="88" width="220" height="180" rx="8" fill="#d7e4ea"/>
+  <rect x="370" y="88" width="220" height="180" rx="8" fill="#d7e4ea"/>
+  <rect x="660" y="88" width="220" height="180" rx="8" fill="#d7e4ea"/>
+  <path d="M80 220c40 18 70-20 110 0s70-18 110 8" fill="none" stroke="#8d4b28" stroke-width="6"/>
+  <path d="M370 220c40 18 70-20 110 0s70-18 110 8" fill="none" stroke="#8d4b28" stroke-width="6"/>
+  <path d="M660 220c40 18 70-20 110 0s70-18 110 8" fill="none" stroke="#8d4b28" stroke-width="6"/>
+  <rect x="120" y="300" width="720" height="28" rx="8" fill="#e2c39a"/>
+</svg>

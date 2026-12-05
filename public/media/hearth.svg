@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-label="Wood hearth">
+  <rect width="960" height="420" fill="#f4ecdf"/>
+  <rect x="160" y="80" width="640" height="260" rx="16" fill="#1e3a4c"/>
+  <ellipse cx="480" cy="230" rx="180" ry="36" fill="#2a241c"/>
+  <path d="M420 220c20-50 40-50 60 0 16-36 40-36 50 8" fill="none" stroke="#e2c39a" stroke-width="10" stroke-linecap="round"/>
+  <rect x="300" y="250" width="360" height="16" rx="8" fill="#8d4b28"/>
+</svg>
